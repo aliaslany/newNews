@@ -1,6 +1,728 @@
 {
-  "generated_at": "2027-01-02T07:23:26.775955+00:00",
+  "generated_at": "2027-01-02T14:43:00.187323+00:00",
   "items": [
+    {
+      "id": "fe1ca0d29537e0fd",
+      "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "published_raw": "Sat, 02 Jan 2027 09:01:35 GMT",
+      "source_id": "guardian",
+      "source_name": "The Guardian",
+      "fetched_at": "2027-01-02T14:42:59.887142+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Strong factual reporting on news pages; MBFC notes a left-of-center lean in framing/opinion content."
+      },
+      "publisher_meta": {
+        "name_fa": "گاردین",
+        "abbr": "GDN",
+        "domain": "theguardian.com",
+        "color": "#052962"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "245f5cef200a8c9d",
+      "title": "Our favorite photos of 2026: A year of distinctive Monitor work",
+      "url": "https://www.csmonitor.com/World/2027/0102/favorite-photos-2026?icid=rss",
+      "published_raw": "Sat, 02 Jan 2027 05:00:11 EST",
+      "source_id": "csmonitor",
+      "source_name": "The Christian Science Monitor",
+      "fetched_at": "2027-01-02T14:42:59.509280+00:00",
+      "reliability": {
+        "rating": "Very High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Rated 'least biased' by MBFC; known for calm, low-sensationalism reporting."
+      },
+      "publisher_meta": {
+        "name_fa": "کریسچن ساینس مانیتور",
+        "abbr": "CSM",
+        "domain": "csmonitor.com",
+        "color": "#1B4B43"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "9b02efaf3ae34b6e",
+      "title": "U.S. and Israel target Iran’s leaders. Tehran retaliates across the Gulf region.",
+      "url": "https://www.csmonitor.com/World/Middle-East/2027/0102/israel-iran-trump-war-tehran-gulf?icid=rss",
+      "published_raw": "Sat, 02 Jan 2027 08:38:26 EST",
+      "source_id": "csmonitor",
+      "source_name": "The Christian Science Monitor",
+      "fetched_at": "2027-01-02T14:42:59.133249+00:00",
+      "reliability": {
+        "rating": "Very High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Rated 'least biased' by MBFC; known for calm, low-sensationalism reporting."
+      },
+      "publisher_meta": {
+        "name_fa": "کریسچن ساینس مانیتور",
+        "abbr": "CSM",
+        "domain": "csmonitor.com",
+        "color": "#1B4B43"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "564f860a0b9047b3",
+      "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+      "published_raw": "Sat, 02 Jan 2027 12:39:03 +0000",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera English",
+      "fetched_at": "2027-01-02T14:42:58.754708+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Valuable for Middle East and Global South coverage often under-reported elsewhere."
+      },
+      "publisher_meta": {
+        "name_fa": "الجزیره (انگلیسی)",
+        "abbr": "AJ",
+        "domain": "aljazeera.com",
+        "color": "#FA9E1B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "3f35de0aba6a2ef0",
+      "title": "How Trump calculated it was time to launch strikes against Iran again",
+      "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+      "published_raw": "Sat, 02 Jan 2027 13:10:36 +0000",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera English",
+      "fetched_at": "2027-01-02T14:42:58.374166+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Valuable for Middle East and Global South coverage often under-reported elsewhere."
+      },
+      "publisher_meta": {
+        "name_fa": "الجزیره (انگلیسی)",
+        "abbr": "AJ",
+        "domain": "aljazeera.com",
+        "color": "#FA9E1B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "002a4b90b49106a8",
+      "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+      "published_raw": "Sat, 02 Jan 2027 13:24:32 +0000",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera English",
+      "fetched_at": "2027-01-02T14:42:57.990462+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Valuable for Middle East and Global South coverage often under-reported elsewhere."
+      },
+      "publisher_meta": {
+        "name_fa": "الجزیره (انگلیسی)",
+        "abbr": "AJ",
+        "domain": "aljazeera.com",
+        "color": "#FA9E1B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "c51b3d92b96acb94",
+      "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+      "url": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+      "published_raw": "Sat, 02 Jan 2027 14:01:19 +0000",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera English",
+      "fetched_at": "2027-01-02T14:42:57.613939+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Valuable for Middle East and Global South coverage often under-reported elsewhere."
+      },
+      "publisher_meta": {
+        "name_fa": "الجزیره (انگلیسی)",
+        "abbr": "AJ",
+        "domain": "aljazeera.com",
+        "color": "#FA9E1B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "27b78be35631ea82",
+      "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+      "published_raw": "Sat, 02 Jan 2027 14:03:11 +0000",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera English",
+      "fetched_at": "2027-01-02T14:42:57.241228+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Valuable for Middle East and Global South coverage often under-reported elsewhere."
+      },
+      "publisher_meta": {
+        "name_fa": "الجزیره (انگلیسی)",
+        "abbr": "AJ",
+        "domain": "aljazeera.com",
+        "color": "#FA9E1B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "31f05010145275d6",
+      "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+      "url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+      "published_raw": "Sat, 02 Jan 2027 14:25:03 +0000",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera English",
+      "fetched_at": "2027-01-02T14:42:56.867401+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Valuable for Middle East and Global South coverage often under-reported elsewhere."
+      },
+      "publisher_meta": {
+        "name_fa": "الجزیره (انگلیسی)",
+        "abbr": "AJ",
+        "domain": "aljazeera.com",
+        "color": "#FA9E1B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "767dc39bbc1e7598",
+      "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+      "published_raw": "Sat, 02 Jan 2027 14:25:09 +0000",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera English",
+      "fetched_at": "2027-01-02T14:42:56.530462+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Valuable for Middle East and Global South coverage often under-reported elsewhere."
+      },
+      "publisher_meta": {
+        "name_fa": "الجزیره (انگلیسی)",
+        "abbr": "AJ",
+        "domain": "aljazeera.com",
+        "color": "#FA9E1B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "cfd794921094b072",
+      "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+      "published_raw": "Sat, 02 Jan 2027 14:29:26 +0000",
+      "source_id": "aljazeera",
+      "source_name": "Al Jazeera English",
+      "fetched_at": "2027-01-02T14:42:56.153526+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Valuable for Middle East and Global South coverage often under-reported elsewhere."
+      },
+      "publisher_meta": {
+        "name_fa": "الجزیره (انگلیسی)",
+        "abbr": "AJ",
+        "domain": "aljazeera.com",
+        "color": "#FA9E1B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "2d36fd1b973597d8",
+      "title": "India news: Modi calls for de-escalation amid renewed Iran war",
+      "url": "https://www.dw.com/en/india-news-modi-calls-for-de-escalation-amid-renewed-iran-war/live-80334337?maca=en-rss-en-top-1022-rdf",
+      "published_raw": "2027-01-02T08:00:00Z",
+      "source_id": "dw",
+      "source_name": "Deutsche Welle (DW)",
+      "fetched_at": "2027-01-02T14:42:55.758490+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Media Bias/Fact Check"
+        ],
+        "note": "Useful for a non-US/UK vantage point on the same stories."
+      },
+      "publisher_meta": {
+        "name_fa": "دویچه‌وله",
+        "abbr": "DW",
+        "domain": "dw.com",
+        "color": "#1B3A6B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "6b8fe37257c8c649",
+      "title": "From asylum rules to citizenship: How Europe has changed for migrants",
+      "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-top-1022-rdf",
+      "published_raw": "2027-01-02T08:52:00Z",
+      "source_id": "dw",
+      "source_name": "Deutsche Welle (DW)",
+      "fetched_at": "2027-01-02T14:42:55.385455+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Media Bias/Fact Check"
+        ],
+        "note": "Useful for a non-US/UK vantage point on the same stories."
+      },
+      "publisher_meta": {
+        "name_fa": "دویچه‌وله",
+        "abbr": "DW",
+        "domain": "dw.com",
+        "color": "#1B3A6B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "cdcbfa7d309de5c6",
+      "title": "Germany news: Industry expects surge in electric vehicle sales",
+      "url": "https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-top-1022-rdf",
+      "published_raw": "2027-01-02T09:20:00Z",
+      "source_id": "dw",
+      "source_name": "Deutsche Welle (DW)",
+      "fetched_at": "2027-01-02T14:42:55.013468+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Media Bias/Fact Check"
+        ],
+        "note": "Useful for a non-US/UK vantage point on the same stories."
+      },
+      "publisher_meta": {
+        "name_fa": "دویچه‌وله",
+        "abbr": "DW",
+        "domain": "dw.com",
+        "color": "#1B3A6B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "ebccf68a061084cf",
+      "title": "Taiwan's vice president visits Austria amid China tensions",
+      "url": "https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-top-1022-rdf",
+      "published_raw": "2027-01-02T10:51:00Z",
+      "source_id": "dw",
+      "source_name": "Deutsche Welle (DW)",
+      "fetched_at": "2027-01-02T14:42:54.637468+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Media Bias/Fact Check"
+        ],
+        "note": "Useful for a non-US/UK vantage point on the same stories."
+      },
+      "publisher_meta": {
+        "name_fa": "دویچه‌وله",
+        "abbr": "DW",
+        "domain": "dw.com",
+        "color": "#1B3A6B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "cddba3f7b745f0ff",
+      "title": "Iran retaliates after US, Israel launch new strikes",
+      "url": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-top-1022-rdf",
+      "published_raw": "2027-01-02T11:31:00Z",
+      "source_id": "dw",
+      "source_name": "Deutsche Welle (DW)",
+      "fetched_at": "2027-01-02T14:42:54.257790+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Media Bias/Fact Check"
+        ],
+        "note": "Useful for a non-US/UK vantage point on the same stories."
+      },
+      "publisher_meta": {
+        "name_fa": "دویچه‌وله",
+        "abbr": "DW",
+        "domain": "dw.com",
+        "color": "#1B3A6B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "0cbd675ef9672514",
+      "title": "Trump lets chip export bill become law without his signature",
+      "url": "https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341?maca=en-rss-en-top-1022-rdf",
+      "published_raw": "2027-01-02T13:26:00Z",
+      "source_id": "dw",
+      "source_name": "Deutsche Welle (DW)",
+      "fetched_at": "2027-01-02T14:42:53.883788+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Media Bias/Fact Check"
+        ],
+        "note": "Useful for a non-US/UK vantage point on the same stories."
+      },
+      "publisher_meta": {
+        "name_fa": "دویچه‌وله",
+        "abbr": "DW",
+        "domain": "dw.com",
+        "color": "#1B3A6B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "6a83868d3e8449ce",
+      "title": "Iranians brace for wider war as US, Israel strike",
+      "url": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-top-1022-rdf",
+      "published_raw": "2027-01-02T14:03:00Z",
+      "source_id": "dw",
+      "source_name": "Deutsche Welle (DW)",
+      "fetched_at": "2027-01-02T14:42:53.507772+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Media Bias/Fact Check"
+        ],
+        "note": "Useful for a non-US/UK vantage point on the same stories."
+      },
+      "publisher_meta": {
+        "name_fa": "دویچه‌وله",
+        "abbr": "DW",
+        "domain": "dw.com",
+        "color": "#1B3A6B"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "910f4baff5af675c",
+      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+      "url": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
+      "published_raw": "Sat, 02 Jan 2027 08:39:22 -0500",
+      "source_id": "pbs-newshour",
+      "source_name": "PBS NewsHour",
+      "fetched_at": "2027-01-02T14:42:53.133738+00:00",
+      "reliability": {
+        "rating": "Very High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Consistently rated near the top for factual reporting with minimal detectable lean."
+      },
+      "publisher_meta": {
+        "name_fa": "پی‌بی‌اس نیوزآور",
+        "abbr": "PBS",
+        "domain": "pbs.org",
+        "color": "#0A3161"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "73525ac551fd5e3f",
+      "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+      "published_raw": "Sat, 02 Jan 2027 05:00:00 -0500",
+      "source_id": "npr",
+      "source_name": "NPR",
+      "fetched_at": "2027-01-02T14:42:52.757866+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Strong factual track record; MBFC notes a slight left-leaning story-selection bias on some coverage."
+      },
+      "publisher_meta": {
+        "name_fa": "ان‌پی‌آر",
+        "abbr": "NPR",
+        "domain": "npr.org",
+        "color": "#F15B1C"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "52a5dc25702f4404",
+      "title": "What to do if you're having trouble getting your estrogen patch",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+      "published_raw": "Sat, 02 Jan 2027 05:00:00 -0500",
+      "source_id": "npr",
+      "source_name": "NPR",
+      "fetched_at": "2027-01-02T14:42:52.382283+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Strong factual track record; MBFC notes a slight left-leaning story-selection bias on some coverage."
+      },
+      "publisher_meta": {
+        "name_fa": "ان‌پی‌آر",
+        "abbr": "NPR",
+        "domain": "npr.org",
+        "color": "#F15B1C"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "a4b2d80240e96844",
+      "title": "Trump holds news conference on renewed attacks on Iran",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+      "published_raw": "Sat, 02 Jan 2027 08:06:16 -0500",
+      "source_id": "npr",
+      "source_name": "NPR",
+      "fetched_at": "2027-01-02T14:42:52.003844+00:00",
+      "reliability": {
+        "rating": "High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Strong factual track record; MBFC notes a slight left-leaning story-selection bias on some coverage."
+      },
+      "publisher_meta": {
+        "name_fa": "ان‌پی‌آر",
+        "abbr": "NPR",
+        "domain": "npr.org",
+        "color": "#F15B1C"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "25eef2babdce4cf7",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "published_raw": "Sat, 02 Jan 2027 06:01:22 GMT",
+      "source_id": "bbc",
+      "source_name": "BBC News",
+      "fetched_at": "2027-01-02T14:42:51.625501+00:00",
+      "reliability": {
+        "rating": "Very High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Long-running wire-style reporting with minimal detectable lean on straight news."
+      },
+      "publisher_meta": {
+        "name_fa": "بی‌بی‌سی نیوز",
+        "abbr": "BBC",
+        "domain": "bbc.com",
+        "color": "#BB1919"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "61d74e15f60e93b6",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "published_raw": "Fri, 01 Jan 2027 19:52:32 GMT",
+      "source_id": "bbc",
+      "source_name": "BBC News",
+      "fetched_at": "2027-01-02T14:42:51.249439+00:00",
+      "reliability": {
+        "rating": "Very High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Long-running wire-style reporting with minimal detectable lean on straight news."
+      },
+      "publisher_meta": {
+        "name_fa": "بی‌بی‌سی نیوز",
+        "abbr": "BBC",
+        "domain": "bbc.com",
+        "color": "#BB1919"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "a85e13f9fdb03b85",
+      "title": "Cuba says drones targeted in US strikes were for defensive use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published_raw": "Fri, 01 Jan 2027 18:18:02 GMT",
+      "source_id": "bbc",
+      "source_name": "BBC News",
+      "fetched_at": "2027-01-02T14:42:50.849543+00:00",
+      "reliability": {
+        "rating": "Very High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Long-running wire-style reporting with minimal detectable lean on straight news."
+      },
+      "publisher_meta": {
+        "name_fa": "بی‌بی‌سی نیوز",
+        "abbr": "BBC",
+        "domain": "bbc.com",
+        "color": "#BB1919"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "d36a9135a58f88c0",
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "published_raw": "Sat, 02 Jan 2027 14:34:29 GMT",
+      "source_id": "bbc",
+      "source_name": "BBC News",
+      "fetched_at": "2027-01-02T14:42:50.474677+00:00",
+      "reliability": {
+        "rating": "Very High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Long-running wire-style reporting with minimal detectable lean on straight news."
+      },
+      "publisher_meta": {
+        "name_fa": "بی‌بی‌سی نیوز",
+        "abbr": "BBC",
+        "domain": "bbc.com",
+        "color": "#BB1919"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
+    {
+      "id": "b85dd7ba64ed9c91",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "published_raw": "Sat, 02 Jan 2027 13:33:15 GMT",
+      "source_id": "bbc",
+      "source_name": "BBC News",
+      "fetched_at": "2027-01-02T14:42:50.068452+00:00",
+      "reliability": {
+        "rating": "Very High",
+        "trackers": [
+          "Ad Fontes Media",
+          "Media Bias/Fact Check"
+        ],
+        "note": "Long-running wire-style reporting with minimal detectable lean on straight news."
+      },
+      "publisher_meta": {
+        "name_fa": "بی‌بی‌سی نیوز",
+        "abbr": "BBC",
+        "domain": "bbc.com",
+        "color": "#BB1919"
+      },
+      "fact_check": {
+        "status": "error",
+        "matches": []
+      }
+    },
     {
       "id": "ca4aba1229de8847",
       "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
@@ -4643,730 +5365,6 @@
         "abbr": "DW",
         "domain": "dw.com",
         "color": "#1B3A6B"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "094a28aa0a6a76b9",
-      "title": "Hungary: Man shoots dead 9-year-old Roma girl",
-      "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-top-1022-rdf",
-      "published_raw": "2026-12-31T13:45:00Z",
-      "source_id": "dw",
-      "source_name": "Deutsche Welle (DW)",
-      "fetched_at": "2026-12-31T17:45:25.013912+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Media Bias/Fact Check"
-        ],
-        "note": "Useful for a non-US/UK vantage point on the same stories."
-      },
-      "publisher_meta": {
-        "name_fa": "دویچه‌وله",
-        "abbr": "DW",
-        "domain": "dw.com",
-        "color": "#1B3A6B"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "b7b031f137b1c8da",
-      "title": "Why the synthesizer is the 2027 Instrument of the Year",
-      "url": "https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-top-1022-rdf",
-      "published_raw": "2026-12-31T14:45:00Z",
-      "source_id": "dw",
-      "source_name": "Deutsche Welle (DW)",
-      "fetched_at": "2026-12-31T17:45:24.667040+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Media Bias/Fact Check"
-        ],
-        "note": "Useful for a non-US/UK vantage point on the same stories."
-      },
-      "publisher_meta": {
-        "name_fa": "دویچه‌وله",
-        "abbr": "DW",
-        "domain": "dw.com",
-        "color": "#1B3A6B"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "96ee9169c7c8aea4",
-      "title": "The world celebrates Beethoven's bicentennial",
-      "url": "https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-top-1022-rdf",
-      "published_raw": "2026-12-31T14:45:00Z",
-      "source_id": "dw",
-      "source_name": "Deutsche Welle (DW)",
-      "fetched_at": "2026-12-31T17:45:24.309861+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Media Bias/Fact Check"
-        ],
-        "note": "Useful for a non-US/UK vantage point on the same stories."
-      },
-      "publisher_meta": {
-        "name_fa": "دویچه‌وله",
-        "abbr": "DW",
-        "domain": "dw.com",
-        "color": "#1B3A6B"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "563ff39abe185773",
-      "title": "After US airstrikes, an uneasy calm in Havana",
-      "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-top-1022-rdf",
-      "published_raw": "2026-12-31T15:46:00Z",
-      "source_id": "dw",
-      "source_name": "Deutsche Welle (DW)",
-      "fetched_at": "2026-12-31T17:45:23.967101+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Media Bias/Fact Check"
-        ],
-        "note": "Useful for a non-US/UK vantage point on the same stories."
-      },
-      "publisher_meta": {
-        "name_fa": "دویچه‌وله",
-        "abbr": "DW",
-        "domain": "dw.com",
-        "color": "#1B3A6B"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "5db07aad1c6f3af9",
-      "title": "US: Trump signs aviation safety bill after deadly midair collision",
-      "url": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-top-1022-rdf",
-      "published_raw": "2026-12-31T16:18:00Z",
-      "source_id": "dw",
-      "source_name": "Deutsche Welle (DW)",
-      "fetched_at": "2026-12-31T17:45:23.620886+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Media Bias/Fact Check"
-        ],
-        "note": "Useful for a non-US/UK vantage point on the same stories."
-      },
-      "publisher_meta": {
-        "name_fa": "دویچه‌وله",
-        "abbr": "DW",
-        "domain": "dw.com",
-        "color": "#1B3A6B"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "de7e329d7dba4b20",
-      "title": "WATCH LIVE: Federal planning commission votes on Trump's embattled D.C. construction projects",
-      "url": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects",
-      "published_raw": "Thu, 31 Dec 2026 09:56:47 -0500",
-      "source_id": "pbs-newshour",
-      "source_name": "PBS NewsHour",
-      "fetched_at": "2026-12-31T17:45:23.275988+00:00",
-      "reliability": {
-        "rating": "Very High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Consistently rated near the top for factual reporting with minimal detectable lean."
-      },
-      "publisher_meta": {
-        "name_fa": "پی‌بی‌اس نیوزآور",
-        "abbr": "PBS",
-        "domain": "pbs.org",
-        "color": "#0A3161"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "fb81fae431cfdea7",
-      "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
-      "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
-      "published_raw": "Thu, 31 Dec 2026 10:54:38 -0500",
-      "source_id": "pbs-newshour",
-      "source_name": "PBS NewsHour",
-      "fetched_at": "2026-12-31T17:45:22.931470+00:00",
-      "reliability": {
-        "rating": "Very High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Consistently rated near the top for factual reporting with minimal detectable lean."
-      },
-      "publisher_meta": {
-        "name_fa": "پی‌بی‌اس نیوزآور",
-        "abbr": "PBS",
-        "domain": "pbs.org",
-        "color": "#0A3161"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "4903e37772cbee01",
-      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-      "published_raw": "Thu, 31 Dec 2026 04:56:52 -0500",
-      "source_id": "npr",
-      "source_name": "NPR",
-      "fetched_at": "2026-12-31T17:45:22.583131+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Strong factual track record; MBFC notes a slight left-leaning story-selection bias on some coverage."
-      },
-      "publisher_meta": {
-        "name_fa": "ان‌پی‌آر",
-        "abbr": "NPR",
-        "domain": "npr.org",
-        "color": "#F15B1C"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "68686cfc39d7916a",
-      "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-      "published_raw": "Thu, 31 Dec 2026 05:00:00 -0500",
-      "source_id": "npr",
-      "source_name": "NPR",
-      "fetched_at": "2026-12-31T17:45:22.227403+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Strong factual track record; MBFC notes a slight left-leaning story-selection bias on some coverage."
-      },
-      "publisher_meta": {
-        "name_fa": "ان‌پی‌آر",
-        "abbr": "NPR",
-        "domain": "npr.org",
-        "color": "#F15B1C"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "c5f702f3f3d192a1",
-      "title": "4 tiny tweaks to help you get back into an old hobby",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
-      "published_raw": "Thu, 31 Dec 2026 05:00:00 -0500",
-      "source_id": "npr",
-      "source_name": "NPR",
-      "fetched_at": "2026-12-31T17:45:21.887670+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Strong factual track record; MBFC notes a slight left-leaning story-selection bias on some coverage."
-      },
-      "publisher_meta": {
-        "name_fa": "ان‌پی‌آر",
-        "abbr": "NPR",
-        "domain": "npr.org",
-        "color": "#F15B1C"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "8c3e471e90af4fc3",
-      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-      "published_raw": "Thu, 31 Dec 2026 06:13:35 -0500",
-      "source_id": "npr",
-      "source_name": "NPR",
-      "fetched_at": "2026-12-31T17:45:21.544217+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Strong factual track record; MBFC notes a slight left-leaning story-selection bias on some coverage."
-      },
-      "publisher_meta": {
-        "name_fa": "ان‌پی‌آر",
-        "abbr": "NPR",
-        "domain": "npr.org",
-        "color": "#F15B1C"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "6acbfbb147268f0a",
-      "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-      "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-      "published_raw": "Thu, 31 Dec 2026 07:23:21 -0500",
-      "source_id": "npr",
-      "source_name": "NPR",
-      "fetched_at": "2026-12-31T17:45:21.192781+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Strong factual track record; MBFC notes a slight left-leaning story-selection bias on some coverage."
-      },
-      "publisher_meta": {
-        "name_fa": "ان‌پی‌آر",
-        "abbr": "NPR",
-        "domain": "npr.org",
-        "color": "#F15B1C"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "01dc21fa5b13a0ed",
-      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-      "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-      "published_raw": "Thu, 31 Dec 2026 12:24:51 -0500",
-      "source_id": "npr",
-      "source_name": "NPR",
-      "fetched_at": "2026-12-31T17:45:20.832360+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Strong factual track record; MBFC notes a slight left-leaning story-selection bias on some coverage."
-      },
-      "publisher_meta": {
-        "name_fa": "ان‌پی‌آر",
-        "abbr": "NPR",
-        "domain": "npr.org",
-        "color": "#F15B1C"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "ab1e8c043c54691d",
-      "title": "2026 was the year that AI became impossible to ignore",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-      "published_raw": "Thu, 31 Dec 2026 12:31:03 -0500",
-      "source_id": "npr",
-      "source_name": "NPR",
-      "fetched_at": "2026-12-31T17:45:20.491310+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Strong factual track record; MBFC notes a slight left-leaning story-selection bias on some coverage."
-      },
-      "publisher_meta": {
-        "name_fa": "ان‌پی‌آر",
-        "abbr": "NPR",
-        "domain": "npr.org",
-        "color": "#F15B1C"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "5d804ce59fe6a448",
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "published_raw": "Thu, 31 Dec 2026 11:08:35 GMT",
-      "source_id": "bbc",
-      "source_name": "BBC News",
-      "fetched_at": "2026-12-31T17:45:20.128327+00:00",
-      "reliability": {
-        "rating": "Very High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Long-running wire-style reporting with minimal detectable lean on straight news."
-      },
-      "publisher_meta": {
-        "name_fa": "بی‌بی‌سی نیوز",
-        "abbr": "BBC",
-        "domain": "bbc.com",
-        "color": "#BB1919"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "35b55d47d11eb0cb",
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "published_raw": "Thu, 31 Dec 2026 10:11:44 GMT",
-      "source_id": "bbc",
-      "source_name": "BBC News",
-      "fetched_at": "2026-12-31T17:45:19.785537+00:00",
-      "reliability": {
-        "rating": "Very High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Long-running wire-style reporting with minimal detectable lean on straight news."
-      },
-      "publisher_meta": {
-        "name_fa": "بی‌بی‌سی نیوز",
-        "abbr": "BBC",
-        "domain": "bbc.com",
-        "color": "#BB1919"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "2e777f1b9c3c02d5",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_raw": "Thu, 31 Dec 2026 14:55:56 GMT",
-      "source_id": "bbc",
-      "source_name": "BBC News",
-      "fetched_at": "2026-12-31T17:45:19.442708+00:00",
-      "reliability": {
-        "rating": "Very High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Long-running wire-style reporting with minimal detectable lean on straight news."
-      },
-      "publisher_meta": {
-        "name_fa": "بی‌بی‌سی نیوز",
-        "abbr": "BBC",
-        "domain": "bbc.com",
-        "color": "#BB1919"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "d55fa36353b61064",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "published_raw": "Thu, 31 Dec 2026 12:33:17 GMT",
-      "source_id": "bbc",
-      "source_name": "BBC News",
-      "fetched_at": "2026-12-31T17:45:19.088462+00:00",
-      "reliability": {
-        "rating": "Very High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Long-running wire-style reporting with minimal detectable lean on straight news."
-      },
-      "publisher_meta": {
-        "name_fa": "بی‌بی‌سی نیوز",
-        "abbr": "BBC",
-        "domain": "bbc.com",
-        "color": "#BB1919"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "c52e2c579ff8f503",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published_raw": "Thu, 31 Dec 2026 13:29:33 GMT",
-      "source_id": "bbc",
-      "source_name": "BBC News",
-      "fetched_at": "2026-12-31T17:45:18.733824+00:00",
-      "reliability": {
-        "rating": "Very High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Long-running wire-style reporting with minimal detectable lean on straight news."
-      },
-      "publisher_meta": {
-        "name_fa": "بی‌بی‌سی نیوز",
-        "abbr": "BBC",
-        "domain": "bbc.com",
-        "color": "#BB1919"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "434ad043eaba7d6d",
-      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "published_raw": "Thu, 31 Dec 2026 04:49:39 GMT",
-      "source_id": "guardian",
-      "source_name": "The Guardian",
-      "fetched_at": "2026-12-31T09:59:57.409290+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Strong factual reporting on news pages; MBFC notes a left-of-center lean in framing/opinion content."
-      },
-      "publisher_meta": {
-        "name_fa": "گاردین",
-        "abbr": "GDN",
-        "domain": "theguardian.com",
-        "color": "#052962"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "2be65d36edafca56",
-      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-      "published_raw": "Thu, 31 Dec 2026 05:00:42 GMT",
-      "source_id": "guardian",
-      "source_name": "The Guardian",
-      "fetched_at": "2026-12-31T09:59:57.041689+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Strong factual reporting on news pages; MBFC notes a left-of-center lean in framing/opinion content."
-      },
-      "publisher_meta": {
-        "name_fa": "گاردین",
-        "abbr": "GDN",
-        "domain": "theguardian.com",
-        "color": "#052962"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "43bd71178c60fc33",
-      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
-      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-      "published_raw": "Thu, 31 Dec 2026 06:00:44 GMT",
-      "source_id": "guardian",
-      "source_name": "The Guardian",
-      "fetched_at": "2026-12-31T09:59:56.677872+00:00",
-      "reliability": {
-        "rating": "High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Strong factual reporting on news pages; MBFC notes a left-of-center lean in framing/opinion content."
-      },
-      "publisher_meta": {
-        "name_fa": "گاردین",
-        "abbr": "GDN",
-        "domain": "theguardian.com",
-        "color": "#052962"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "a5646be45326bf06",
-      "title": "10 Stories Behind Our Journalism This Year",
-      "url": "https://www.propublica.org/article/propublica-saturday-story-newsletter-round-up",
-      "published_raw": "Tue, 29 Dec 2026 10:00:00 +0000",
-      "source_id": "propublica",
-      "source_name": "ProPublica",
-      "fetched_at": "2026-12-31T09:59:56.312329+00:00",
-      "reliability": {
-        "rating": "Very High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Investigative, evidence-heavy reporting; multiple Pulitzer Prizes for accuracy-critical work."
-      },
-      "publisher_meta": {
-        "name_fa": "پروپابلیکا",
-        "abbr": "PP",
-        "domain": "propublica.org",
-        "color": "#DE2020"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "a5fc5a3bc0599f49",
-      "title": "Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them.",
-      "url": "https://www.propublica.org/article/vitamin-k-drops-testing",
-      "published_raw": "Tue, 29 Dec 2026 10:30:00 +0000",
-      "source_id": "propublica",
-      "source_name": "ProPublica",
-      "fetched_at": "2026-12-31T09:59:55.947332+00:00",
-      "reliability": {
-        "rating": "Very High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Investigative, evidence-heavy reporting; multiple Pulitzer Prizes for accuracy-critical work."
-      },
-      "publisher_meta": {
-        "name_fa": "پروپابلیکا",
-        "abbr": "PP",
-        "domain": "propublica.org",
-        "color": "#DE2020"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "83dd6f888aae1531",
-      "title": "Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn’t Feel Free.",
-      "url": "https://www.propublica.org/article/life-after-dilley-ariana-velasquez",
-      "published_raw": "Tue, 29 Dec 2026 11:00:00 +0000",
-      "source_id": "propublica",
-      "source_name": "ProPublica",
-      "fetched_at": "2026-12-31T09:59:55.584711+00:00",
-      "reliability": {
-        "rating": "Very High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Investigative, evidence-heavy reporting; multiple Pulitzer Prizes for accuracy-critical work."
-      },
-      "publisher_meta": {
-        "name_fa": "پروپابلیکا",
-        "abbr": "PP",
-        "domain": "propublica.org",
-        "color": "#DE2020"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "70a808a78a6db585",
-      "title": "Austria has been neutral for 70 years. Russia is forcing a rethink.",
-      "url": "https://www.csmonitor.com/World/Europe/2026/1222/austria-neutrality-nato-eu-sky-shield-russia-ukraine?icid=rss",
-      "published_raw": "Tue, 22 Dec 2026 12:25:37 EST",
-      "source_id": "csmonitor",
-      "source_name": "The Christian Science Monitor",
-      "fetched_at": "2026-12-31T09:59:55.220323+00:00",
-      "reliability": {
-        "rating": "Very High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Rated 'least biased' by MBFC; known for calm, low-sensationalism reporting."
-      },
-      "publisher_meta": {
-        "name_fa": "کریسچن ساینس مانیتور",
-        "abbr": "CSM",
-        "domain": "csmonitor.com",
-        "color": "#1B4B43"
-      },
-      "fact_check": {
-        "status": "error",
-        "matches": []
-      }
-    },
-    {
-      "id": "db65c73b81022deb",
-      "title": "In southeastern Turkey, dengbêj singers give voice to Kurdish history",
-      "url": "https://www.csmonitor.com/World/Middle-East/2026/1222/turkey-kurds-culture-music-storytelling-dengbej?icid=rss",
-      "published_raw": "Tue, 22 Dec 2026 13:00:49 EST",
-      "source_id": "csmonitor",
-      "source_name": "The Christian Science Monitor",
-      "fetched_at": "2026-12-31T09:59:54.858909+00:00",
-      "reliability": {
-        "rating": "Very High",
-        "trackers": [
-          "Ad Fontes Media",
-          "Media Bias/Fact Check"
-        ],
-        "note": "Rated 'least biased' by MBFC; known for calm, low-sensationalism reporting."
-      },
-      "publisher_meta": {
-        "name_fa": "کریسچن ساینس مانیتور",
-        "abbr": "CSM",
-        "domain": "csmonitor.com",
-        "color": "#1B4B43"
       },
       "fact_check": {
         "status": "error",
